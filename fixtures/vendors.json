@@ -1,0 +1,35 @@
+[
+  {
+    "name": "seats",
+    "required": [
+      "itineraryId",
+      "travellerIds",
+      "flightIds"
+    ],
+    "example": {
+      "itineraryId": "trip-sample",
+      "travellerIds": [
+        "p-a",
+        "p-b"
+      ],
+      "flightIds": [
+        "flight-c"
+      ]
+    }
+  },
+  {
+    "name": "baggage",
+    "required": [
+      "instructionId",
+      "bagId",
+      "operation",
+      "flightId"
+    ],
+    "example": {
+      "instructionId": "bag-job",
+      "bagId": "bag-a",
+      "operation": "unload",
+      "flightId": "flight-b"
+    }
+  }
+]

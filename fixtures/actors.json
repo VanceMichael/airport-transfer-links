@@ -1,0 +1,26 @@
+[
+  {
+    "id": "actor-1",
+    "role": "agency",
+    "organisation": "local-org",
+    "token": "synthetic-airport-transfer-links-agency"
+  },
+  {
+    "id": "actor-2",
+    "role": "traveller",
+    "organisation": "local-org",
+    "token": "synthetic-airport-transfer-links-traveller"
+  },
+  {
+    "id": "actor-3",
+    "role": "ground",
+    "organisation": "local-org",
+    "token": "synthetic-airport-transfer-links-ground"
+  },
+  {
+    "id": "actor-4",
+    "role": "baggage",
+    "organisation": "local-org",
+    "token": "synthetic-airport-transfer-links-baggage"
+  }
+]

@@ -1,0 +1,166 @@
+[
+  {
+    "id": "station-old",
+    "kind": "airport",
+    "links": [],
+    "code": "OLD",
+    "connectionMinutes": 40
+  },
+  {
+    "id": "station-new",
+    "kind": "airport",
+    "links": [],
+    "code": "NEW",
+    "connectionMinutes": 55
+  },
+  {
+    "id": "station-x",
+    "kind": "airport",
+    "links": [],
+    "code": "XXX",
+    "connectionMinutes": 45
+  },
+  {
+    "id": "transfer",
+    "kind": "surface-transfer",
+    "links": [
+      "station-old",
+      "station-new"
+    ],
+    "minutes": 110
+  },
+  {
+    "id": "cutover",
+    "kind": "cutover",
+    "links": [
+      "station-old",
+      "station-new"
+    ],
+    "at": "2026-11-26T00:00:00+08:00"
+  },
+  {
+    "id": "flight-a",
+    "kind": "flight",
+    "links": [
+      "station-x",
+      "station-old"
+    ],
+    "carrier": "CA",
+    "number": "CA1001",
+    "arriveAt": "2026-11-26T09:00:00+08:00",
+    "revision": 1,
+    "seats": 3
+  },
+  {
+    "id": "flight-b",
+    "kind": "flight",
+    "links": [
+      "station-new",
+      "station-x"
+    ],
+    "carrier": "CZ",
+    "number": "CZ2001",
+    "departAt": "2026-11-26T10:15:00+08:00",
+    "revision": 1,
+    "seats": 2
+  },
+  {
+    "id": "flight-c",
+    "kind": "flight",
+    "links": [
+      "station-new",
+      "station-x"
+    ],
+    "carrier": "CA",
+    "number": "CA1003",
+    "departAt": "2026-11-26T13:15:00+08:00",
+    "revision": 1,
+    "seats": 2
+  },
+  {
+    "id": "group-a",
+    "kind": "traveller-group",
+    "links": [],
+    "allowSplit": false,
+    "members": [
+      "p-a",
+      "p-b"
+    ]
+  },
+  {
+    "id": "p-a",
+    "kind": "traveller",
+    "links": [
+      "group-a"
+    ],
+    "ticket": "T-A",
+    "channel": "agency-a"
+  },
+  {
+    "id": "p-b",
+    "kind": "traveller",
+    "links": [
+      "group-a"
+    ],
+    "ticket": "T-B",
+    "channel": "agency-a"
+  },
+  {
+    "id": "bag-a",
+    "kind": "bag",
+    "links": [
+      "p-a",
+      "flight-a"
+    ],
+    "tag": "BAG-A"
+  },
+  {
+    "id": "bag-b",
+    "kind": "bag",
+    "links": [
+      "p-b",
+      "flight-a"
+    ],
+    "tag": "BAG-B"
+  },
+  {
+    "id": "schedule-2",
+    "kind": "incoming-schedule",
+    "links": [
+      "flight-a",
+      "station-new"
+    ],
+    "revision": 2,
+    "arriveAt": "2026-11-26T10:30:00+08:00"
+  },
+  {
+    "id": "schedule-late",
+    "kind": "incoming-schedule",
+    "links": [
+      "flight-a",
+      "station-old"
+    ],
+    "revision": 1,
+    "arriveAt": "2026-11-26T09:00:00+08:00"
+  },
+  {
+    "id": "load-a",
+    "kind": "incoming-bag-scan",
+    "links": [
+      "bag-a",
+      "flight-b"
+    ],
+    "operation": "loaded",
+    "sequence": 3
+  },
+  {
+    "id": "unload-a",
+    "kind": "incoming-bag-scan",
+    "links": [
+      "bag-a",
+      "flight-b"
+    ],
+    "operation": "unloaded",
+    "sequence": 4
+  }
+]
