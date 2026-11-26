@@ -2,25 +2,50 @@
   {
     "id": "actor-1",
     "role": "agency",
-    "organisation": "local-org",
-    "token": "synthetic-airport-transfer-links-agency"
+    "organisation": "agency-a",
+    "token": "synthetic-airport-transfer-links-agency",
+    "subjectId": "agency-a"
   },
   {
     "id": "actor-2",
     "role": "traveller",
-    "organisation": "local-org",
-    "token": "synthetic-airport-transfer-links-traveller"
+    "organisation": "agency-a",
+    "token": "synthetic-airport-transfer-links-traveller",
+    "subjectId": "p-a"
   },
   {
     "id": "actor-3",
     "role": "ground",
-    "organisation": "local-org",
-    "token": "synthetic-airport-transfer-links-ground"
+    "organisation": "station-new",
+    "token": "synthetic-airport-transfer-links-ground",
+    "subjectId": "station-new"
   },
   {
     "id": "actor-4",
     "role": "baggage",
-    "organisation": "local-org",
-    "token": "synthetic-airport-transfer-links-baggage"
+    "organisation": "station-new",
+    "token": "synthetic-airport-transfer-links-baggage",
+    "subjectId": "station-new"
+  },
+  {
+    "id": "agency-b",
+    "role": "agency",
+    "subjectId": "agency-b",
+    "organisation": "agency-b",
+    "token": "synthetic-q6-agency-b"
+  },
+  {
+    "id": "traveller-b",
+    "role": "traveller",
+    "subjectId": "p-b",
+    "organisation": "agency-a",
+    "token": "synthetic-q6-traveller-b"
+  },
+  {
+    "id": "baggage-old",
+    "role": "baggage",
+    "subjectId": "station-old",
+    "organisation": "station-old",
+    "token": "synthetic-q6-baggage-old"
   }
 ]

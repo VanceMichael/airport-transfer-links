@@ -162,5 +162,37 @@
     ],
     "operation": "unloaded",
     "sequence": 4
+  },
+  {
+    "id": "agency-a",
+    "kind": "ticket-agency",
+    "links": [],
+    "name": "合成票务甲"
+  },
+  {
+    "id": "agency-b",
+    "kind": "ticket-agency",
+    "links": [],
+    "name": "合成票务乙"
+  },
+  {
+    "id": "ticketed-trip-a",
+    "kind": "ticketed-itinerary",
+    "links": [
+      "group-a",
+      "p-a",
+      "p-b",
+      "flight-a",
+      "flight-b"
+    ],
+    "travellerIds": [
+      "p-a",
+      "p-b"
+    ],
+    "flightIds": [
+      "flight-a",
+      "flight-b"
+    ],
+    "seatState": "confirmed"
   }
 ]
